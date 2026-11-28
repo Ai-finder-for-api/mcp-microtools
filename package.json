@@ -1,0 +1,26 @@
+{
+  "name": "mcp-microtools",
+  "version": "1.0.0",
+  "description": "A tiny stdio MCP server for JSON, URLs, Base64, hashes, and timestamps.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "json",
+    "developer-tools"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ai-finder-for-api/mcp-microtools.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "zod": "4.6.7"
+  }
+}
